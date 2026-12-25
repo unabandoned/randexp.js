@@ -15,6 +15,8 @@ declare namespace RandExp {
 }
 
 declare class RandExp {
+    static RandExp: typeof RandExp;
+    static default: typeof RandExp;
     static randexp(pattern: string | RegExp, flags?: string): string;
     static sugar(): void;
     constructor(pattern: string | RegExp, flags?: string);

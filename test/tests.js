@@ -83,6 +83,11 @@ module.exports = {
       desc: 'Matches a backspace.'
     },
 
+    '[\\n]': {
+      regexp: /something[\n]/,
+      desc: 'Matches one character outside of the default range.'
+    },
+
     '\\XXX': {
       regexp: [/\108/, /\50/],
       desc: 'Matches the ASCII character expressed by the octal number XXX.'
