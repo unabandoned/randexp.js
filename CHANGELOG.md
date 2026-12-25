@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.11](https://github.com/unabandoned/randexp.js/compare/randexp-v0.5.10...randexp-v0.5.11) (2026-12-25)
+
+
+### Bug Fixes
+
+* **types:** describe defaultRange without the drange package ([#75](https://github.com/unabandoned/randexp.js/issues/75)) ([7971fa1](https://github.com/unabandoned/randexp.js/commit/7971fa12134c551d13c8770fd0ea412cb5b8c336))
+
 ## [0.5.10](https://github.com/unabandoned/randexp.js/compare/randexp-v0.5.9...randexp-v0.5.10) (2026-12-01)
 
 
