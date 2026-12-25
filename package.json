@@ -24,7 +24,7 @@
     "types/index.d.ts"
   ],
   "scripts": {
-    "test": "node --test test/*-test.js",
+    "test": "node --test test/*-test.js test/*-test.mjs",
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "directories": {

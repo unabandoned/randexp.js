@@ -119,6 +119,29 @@ upstream:
         the engines part is ported: engines goes from >=14 to >=20, the oldest
         Node CI tests here ([20, 22, 24]); the node: protocol imports and biome
         suppressions are in src/ and test/*.ts, which this fork does not have
+    - sha: b5549822
+      decision: declined
+      note: >-
+        types the tokens in src/randexp.ts, which this fork does not have (see
+        c45c6b8c); no behaviour change
+    - sha: a5fb5d47
+      decision: ported
+      note: >-
+        exposes the class as RandExp and default on module.exports, so a named ESM
+        import works; types and a test added
+    - sha: 0f4f554c
+      decision: declined
+      note: >-
+        rewrites two indexOf checks as includes in src/randexp.ts; no behaviour
+        change for this fork
+    - sha: ea9326e4
+      decision: declined
+      note: >-
+        dependabot bump in upstream's package-lock; this fork carries none
+    - sha: d7408b3d
+      decision: declined
+      note: >-
+        adds a CodSpeed workflow and benchmark tied to upstream's CodSpeed account
 
 summary: >-
   Generates random strings that match a given regular expression.
