@@ -73,3 +73,28 @@ describe('Followed by groups', () => {
     assert.equal(randexp(/hi(?! no one)/), 'hi');
   });
 });
+
+describe('Lazy quantifiers', () => {
+  it('Generates valid matches for lazy repetitions', () => {
+    for (const reg of [/^a+?$/, /^a*?$/, /^a??$/, /^a{2,4}?$/]) {
+      const rand = new RandExp(reg);
+      for (let i = 0; i < 10; i++) {
+        const out = rand.gen();
+        assert.ok(reg.test(out), `'${out}' did not match ${reg}`);
+      }
+    }
+  });
+});
+
+describe('Lowercase and escaped character codes', () => {
+  it('Decodes lowercase hex, unicode, control escapes, and escaped dashes/backslashes', () => {
+    assert.equal(randexp(/\x2d/), '-');
+    assert.equal(randexp(/\u0061/), 'a');
+    assert.equal(randexp(/\cj/), '\n');
+    assert.equal(randexp(/\x5c/), '\\');
+    assert.equal(randexp(/\\\x41/), '\\A');
+    for (let i = 0; i < 20; i++) {
+      assert.ok(/^[az-]$/.test(randexp(/[a\x2dz]/)));
+    }
+  });
+});

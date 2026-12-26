@@ -142,6 +142,12 @@ upstream:
       decision: declined
       note: >-
         adds a CodSpeed workflow and benchmark tied to upstream's CodSpeed account
+    - sha: "c5182ca5"
+      decision: ported
+      note: >-
+        lazy quantifiers and lowercase hex, unicode and control escapes; the parser
+        half is in @unabandoned/ret 0.5.7, so the dependency floor moves there and
+        upstream's tests are added to test/main-test.js
 
 summary: >-
   Generates random strings that match a given regular expression.
