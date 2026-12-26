@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.12](https://github.com/unabandoned/randexp.js/compare/randexp-v0.5.11...randexp-v0.5.12) (2026-12-26)
+
+
+### Features
+
+* support lazy quantifiers and lowercase escapes ([#80](https://github.com/unabandoned/randexp.js/issues/80)) ([63b31ec](https://github.com/unabandoned/randexp.js/commit/63b31ecf95eb7b37a7850d9824c5bdb5cad418c2))
+
+
+### Bug Fixes
+
+* generate one-character classes, and support named ESM imports ([#77](https://github.com/unabandoned/randexp.js/issues/77)) ([cf18067](https://github.com/unabandoned/randexp.js/commit/cf18067c276d4ae6adea21d33bf47fef44aec06a))
+
 ## [0.5.11](https://github.com/unabandoned/randexp.js/compare/randexp-v0.5.10...randexp-v0.5.11) (2026-12-25)
 
 
