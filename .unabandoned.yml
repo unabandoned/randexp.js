@@ -9,7 +9,7 @@ upstream:
   # Upstream commits looked at, so the drift report stops re-reporting them and
   # a genuinely new commit stands out.
   reviewed:
-    - sha: 6e975229
+    - sha: "6e975229"
       decision: declined
       note: >-
         adds a README section routing vulnerability reports to Tidelift; this
